@@ -11,5 +11,5 @@ If you share similar interests in time series analysis, energy systems, electric
 I’m always happy to exchange ideas, collaborate, and learn from the community.
 
 ## 📬 How to reach me:
-- **Email**: [qiang.zhang@sydney.edu.au](mailto:qiang.zhang@sydney.edu.au)
+- **Email**: [Qzha5528@gmail.com](mailto:Qzha5528@gmail.com)
 - **LinkedIn**: [Eric's LinkedIn](https://www.linkedin.com/in/EricZusydDA)
